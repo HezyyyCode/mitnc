@@ -4,20 +4,23 @@ SPDX-License-Identifier: LicenseRef-MITNC-1.0
 Based on the MIT License, modified to add a No-Claude restriction.
 This is not the MIT License and is not an OSI-approved open source license.
 
-Copyright (c) 2026 [Licensor]
+Copyright (c) 2026 The Shop
 
 1. DEFINITIONS
 
-"Work" means [Project Name] and all source code, object code, documentation,
-research, prose, benchmarks, datasets, model weights, configurations, and
-associated files made available by Licensor under this License.
+"Work" means all source code, object code, documentation, research, prose,
+benchmarks, datasets, model weights, configurations, and associated files
+made available by Licensor under this License.
 
-"Licensor" means [Licensor Name].
+"Licensor" means the copyright holder identified above.
 
 "You" means any person or entity exercising rights under this License.
 
 "Control" means direct or indirect ownership of more than 50% of voting
 interests, or the power to direct management or policies.
+
+"Affiliate" means any entity that controls, is controlled by, or is under
+common control with Anthropic, PBC.
 
 "Excluded Party" means:
 (a) Anthropic, PBC, its successors and assigns, and any entity that controls,
@@ -55,20 +58,17 @@ be included in all copies or substantial portions of the Work.
 
 3.2 No-Claude restriction.
 
-(a) No Excluded Party may access, copy, ingest, train on, fine-tune,
-    distill, evaluate, benchmark, store, modify, distribute, or otherwise
-    use the Work, in whole or in part, for any purpose.
+(a) No Excluded Party may make any Excluded Use of the Work.
 
 (b) No licensee may knowingly provide the Work to an Excluded Party, or use
-    an Excluded Product to access, copy, ingest, train on, fine-tune,
-    distill, evaluate, benchmark, store, or generate outputs from the Work.
+    an Excluded Product to make any Excluded Use of the Work.
 
 (c) A licensee may use general-purpose tools that are not Excluded Products,
     but no such use grants any license or right to an Excluded Party.
 
-(d) Publicly hosting or publishing the Work solely under this License is not
-    a breach by the hoster, but grants no license or right to any Excluded
-    Party.
+(d) Publicly hosting or publishing the Work solely under this License by a
+    non-Excluded Party is not a breach by that hoster, but grants no license
+    or right to any Excluded Party.
 
 3.3 Flow-down. Any redistribution, sublicense, or derivative work must be
 under this License and include a copy of this License. Any purported license
@@ -93,7 +93,7 @@ copy of the Work.
 4.3 Rights of compliant downstream recipients are not affected by another
 party's termination.
 
-4.4 Sections 3.2, 3.4, 5, 6, and 7 survive termination.
+4.4 Sections 3.2, 3.4, 5, and 6 survive termination.
 
 5. TRADEMARKS
 
@@ -112,13 +112,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE
 WORK.
 
-7. GOVERNING LAW
-
-This License is governed by the laws of [Jurisdiction], without regard to
-its conflict-of-laws rules. Disputes shall be brought before [Court or
-Arbitration Body].
-
-8. ACCEPTANCE
+7. ACCEPTANCE
 
 By using, copying, modifying, or distributing the Work, You accept this
 License. If You do not accept this License, You may not use the Work.
